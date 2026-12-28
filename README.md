@@ -2,7 +2,7 @@
 
 Media Toolkit is an offline Android app for converting, compressing and resizing photos. Convert a batch of HEIC photos to JPEG, fit images to an upload limit, or compare an edited image with the original before exporting. The app processes images on your phone and saves new copies in **Downloads → Media Toolkit**.
 
-[Download the signed APK](https://github.com/SurajHelloWorld/Media-Toolkit/releases/download/v1.1.1/Media-Toolkit-1.1.1.apk) · [Release notes](https://github.com/SurajHelloWorld/Media-Toolkit/releases/tag/v1.1.1) · [Android builds](https://github.com/SurajHelloWorld/Media-Toolkit/actions/workflows/android.yml)
+[Download the signed APK](https://github.com/cheems0707/Media-Toolkit/releases/download/v1.1.1/Media-Toolkit-1.1.1.apk) · [Release notes](https://github.com/cheems0707/Media-Toolkit/releases/tag/v1.1.1) · [Android builds](https://github.com/cheems0707/Media-Toolkit/actions/workflows/android.yml)
 
 ## Install
 
